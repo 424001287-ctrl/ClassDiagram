@@ -1,0 +1,14 @@
+C:\Users\Administrator\ClassDiagram\BankAccount\bin\Debug\net10.0\BankAccount.exe
+C:\Users\Administrator\ClassDiagram\BankAccount\bin\Debug\net10.0\BankAccount.deps.json
+C:\Users\Administrator\ClassDiagram\BankAccount\bin\Debug\net10.0\BankAccount.runtimeconfig.json
+C:\Users\Administrator\ClassDiagram\BankAccount\bin\Debug\net10.0\BankAccount.dll
+C:\Users\Administrator\ClassDiagram\BankAccount\bin\Debug\net10.0\BankAccount.pdb
+C:\Users\Administrator\ClassDiagram\BankAccount\obj\Debug\net10.0\BankAccount.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\ClassDiagram\BankAccount\obj\Debug\net10.0\BankAccount.AssemblyInfoInputs.cache
+C:\Users\Administrator\ClassDiagram\BankAccount\obj\Debug\net10.0\BankAccount.AssemblyInfo.cs
+C:\Users\Administrator\ClassDiagram\BankAccount\obj\Debug\net10.0\BankAccount.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\ClassDiagram\BankAccount\obj\Debug\net10.0\BankAccount.dll
+C:\Users\Administrator\ClassDiagram\BankAccount\obj\Debug\net10.0\refint\BankAccount.dll
+C:\Users\Administrator\ClassDiagram\BankAccount\obj\Debug\net10.0\BankAccount.pdb
+C:\Users\Administrator\ClassDiagram\BankAccount\obj\Debug\net10.0\BankAccount.genruntimeconfig.cache
+C:\Users\Administrator\ClassDiagram\BankAccount\obj\Debug\net10.0\ref\BankAccount.dll
